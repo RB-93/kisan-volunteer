@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "255229413199",
+    "firebase_url": "https://kisan-volunteer-default-rtdb.firebaseio.com",
+    "project_id": "kisan-volunteer",
+    "storage_bucket": "kisan-volunteer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255229413199:android:839a767e31c86b17b9e73a",
+        "android_client_info": {
+          "package_name": "com.app.kisan.syncer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyGV9BYRZXadXqzoNxNnqQZ9aLYOQDsuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255229413199:android:f30a62c8e5269149b9e73a",
+        "android_client_info": {
+          "package_name": "com.app.kisan.volunteer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyGV9BYRZXadXqzoNxNnqQZ9aLYOQDsuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:255229413199:android:31ede1ee8d9a0828b9e73a",
+        "android_client_info": {
+          "package_name": "com.app.kisan.volunteer.prod"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDyGV9BYRZXadXqzoNxNnqQZ9aLYOQDsuw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
